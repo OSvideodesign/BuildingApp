@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "ועד הבית שלנו",
+    "slug": "vaad-habait",
+    "version": "3.1.2",
+    "orientation": "portrait",
+    "icon": "./assets/icon_v3.png",
+    "scheme": "vaad-habait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/icon_v3.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#3F51B5"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.vaad.habait",
+      "icon": "./assets/icon_v3.png",
+      "backgroundColor": "#ffffff"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon_v3.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.vaad.habait"
+    },
+    "web": {
+      "favicon": "./assets/icon_v3.png",
+      "bundler": "metro",
+      "display": "standalone",
+      "backgroundColor": "#3F51B5",
+      "themeColor": "#3F51B5"
+    },
+    "plugins": [
+      "expo-router"
+    ]
+  }
+}
